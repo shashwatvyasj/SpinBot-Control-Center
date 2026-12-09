@@ -1,0 +1,13 @@
+# Local test state & crash logs
+SpinBotControlCenter/
+*.dat
+*.log
+*.rsp
+
+# Visual Studio / IDE / OS files
+.vs/
+obj/
+*.user
+*.suo
+Thumbs.db
+.DS_Store

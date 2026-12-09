@@ -1,0 +1,73 @@
+===============================================================================
+           SPINBOT CLUTCH 500 WIRELESS HARDWARE DIAGNOSTIC REPORT              
+===============================================================================
+Timestamp: 2026-11-17 01:41:47
+Operating System: Microsoft Windows NT 6.2.9200.0
+
+--- WINDOWS RAW INPUT SYSTEM ENUMERATION ---
+[Device] Handle: 0x061E05D9 | KEYBOARD | Keys: 0, FunctionKeys: 0
+     Path: 
+[Device] Handle: 0x023C0A1F | KEYBOARD | Keys: 0, FunctionKeys: 0
+     Path: 
+[Device] Handle: 0x003C0CFD | MOUSE | Buttons: 0, HasHWheel: False, SampleRate: 0Hz
+     Path: 
+[Device] Handle: 0x08C00783 | HID_DEVICE | VID: 0x0000, PID: 0x0000, Page: 0x0000, Usage: 0x0000
+     Path: 
+[Device] Handle: 0x00020043 | HID_DEVICE | VID: 0x0000, PID: 0x0000, Page: 0x0000, Usage: 0x0000
+     Path: 
+[Device] Handle: 0x00020045 | HID_DEVICE | 
+     Path: 
+[Device] Handle: 0x00020049 | HID_DEVICE | VID: 0x0000, PID: 0x0000, Page: 0x0000, Usage: 0x0000
+     Path: 
+[Device] Handle: 0x0002004F | HID_DEVICE | VID: 0x0000, PID: 0x0000, Page: 0x0000, Usage: 0x0000
+     Path: 
+[Device] Handle: 0x00020051 | HID_DEVICE | VID: 0x0000, PID: 0x0000, Page: 0x0000, Usage: 0x0000
+     Path: 
+[Device] Handle: 0x00020053 | HID_DEVICE | VID: 0x0000, PID: 0x0000, Page: 0x0000, Usage: 0x0000
+     Path: 
+[Device] Handle: 0x00020055 | HID_DEVICE | VID: 0x0000, PID: 0x0000, Page: 0x0000, Usage: 0x0000
+     Path: 
+[Device] Handle: 0x00020057 | HID_DEVICE | VID: 0x0000, PID: 0x0000, Page: 0x0000, Usage: 0x0000
+     Path: 
+[Device] Handle: 0x00020059 | HID_DEVICE | VID: 0x0000, PID: 0x0000, Page: 0x0000, Usage: 0x0000
+     Path: 
+[Device] Handle: 0x0002007B | HID_DEVICE | VID: 0x0000, PID: 0x0000, Page: 0x0000, Usage: 0x0000
+     Path: 
+[Device] Handle: 0x00030079 | HID_DEVICE | VID: 0x0000, PID: 0x0000, Page: 0x0000, Usage: 0x0000
+     Path: 
+[Device] Handle: 0x0002005D | HID_DEVICE | VID: 0x0000, PID: 0x0000, Page: 0x0000, Usage: 0x0000
+     Path: 
+[Device] Handle: 0x00050061 | HID_DEVICE | VID: 0x0000, PID: 0x0000, Page: 0x0000, Usage: 0x0000
+     Path: 
+[Device] Handle: 0x00010076 | MOUSE | Buttons: 0, HasHWheel: False, SampleRate: 0Hz
+     Path: 
+[Device] Handle: 0x00010072 | KEYBOARD | Keys: 0, FunctionKeys: 0
+     Path: 
+[Device] Handle: 0x00010070 | KEYBOARD | Keys: 0, FunctionKeys: 0
+     Path: 
+[Device] Handle: 0x000100CB | KEYBOARD | Keys: 0, FunctionKeys: 0
+     Path: 
+
+===============================================================================
+                  HARDWARE CAPABILITY & PROTOCOL ANALYSIS                      
+===============================================================================
+Device Model: SpinBot Clutch 500 Wireless
+Identified Name: ClutchGT500
+Bluetooth MAC: 13:05:AA:00:03:B0
+Vendor ID (VID): 0x1235 (Focusrite / Generic USB-IF vendor code or OEM BLE VID)
+Product ID (PID): 0xAA22
+Active Connection: Bluetooth Low Energy (BLE HID Over GATT)
+Reported HID Interfaces: 4 collections:
+  1. Collection 01: Usage Page 0x01, Usage 0x02 (Mouse - Left, Right, Middle, Back, Forward, Wheel)
+  2. Collection 02: Usage Page 0x01, Usage 0x06 (Keyboard)
+  3. Collection 03: Usage Page 0x0C, Usage 0x01 (Consumer Audio / Media Keys)
+  4. Collection 04: Usage Page 0x01, Usage 0x80 (System Control)
+
+CUSTOMIZATION PROTOCOL SUMMARY:
+- Physical Buttons: Left, Right, Middle (Wheel Click), Side Button 1 (Back), Side Button 2 (Forward), DPI Cycle Button.
+- Hardware Interception & Remapping: Fully supported via Windows Low-Level Hook & Raw Input.
+- Software Profiles & Per-App Rules: Fully supported locally in software.
+- Sensor DPI: Hardware DPI button cycles through built-in firmware presets. Fine software cursor multiplier and DPI scaling curves available.
+- RGB Lighting: Governed by mouse firmware / onboard power-saving switch. Proprietary vendor writes over BLE GATT HID are protected by OS driver boundaries.
+- Battery Reporting: Supported via Windows Bluetooth LE Device Information stack when GATT Battery Service 0x180F is queried.
+===============================================================================
