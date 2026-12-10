@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpinBot Clutch 500 Control Center — Official Windows Software &amp; Driver Download | Shashwat Vyas</title>
+  <meta name="description" content="Download SpinBot Control Center for the SpinBot Clutch 500 Wireless (ClutchGT500) gaming mouse on Windows 10 &amp; 11. Remap buttons, Hold+Scroll Brightness &amp; Volume gestures, 2-button chords, Floating HUD, Bluetooth detection, and 800-4800 DPI tuning. Built by Shashwat Vyas." />
+  <meta name="keywords" content="SpinBot Clutch 500 software, SpinBot Clutch 500 driver download, SpinBot Control Center, ClutchGT500 mouse software, SpinBot mouse remapper Windows 11, Shashwat Vyas GitHub, shashwatvyasj" />
+  <meta name="author" content="Shashwat Vyas" />
+  <link rel="canonical" href="https://shashwatvyasj.github.io/SpinBot-Control-Center/" />
+  <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/shashwatvyasj/SpinBot-Control-Center/main/assets/spinbot-logo.png" />
+
+  <!-- Open Graph / Social Share -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shashwatvyasj.github.io/SpinBot-Control-Center/" />
+  <meta property="og:title" content="SpinBot Control Center — Clutch 500 Wireless Windows Software" />
+  <meta property="og:description" content="Open-source Deep AMOLED Forest-Sage desktop companion for SpinBot Clutch 500 Wireless: multi-trigger remapping, Hold+Scroll Brightness/Volume, 2-button chords, live Bluetooth status &amp; DPI tuning." />
+  <meta property="og:image" content="https://raw.githubusercontent.com/shashwatvyasj/SpinBot-Control-Center/main/assets/spinbot-banner.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SpinBot Control Center — Clutch 500 Wireless Software" />
+  <meta name="twitter:description" content="Standalone Windows 10/11 utility for SpinBot Clutch 500 Wireless by Shashwat Vyas (@shashwatvyasj)." />
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/shashwatvyasj/SpinBot-Control-Center/main/assets/spinbot-banner.png" />
+
+  <!-- Structured Data for Google Search Rich Results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "SpinBot Control Center (Clutch 500 Wireless Edition)",
+    "alternateName": ["SpinBot Clutch 500 Software", "ClutchGT500 Control Center"],
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Windows 10, Windows 11",
+    "softwareVersion": "2.0",
+    "license": "https://opensource.org/licenses/MIT",
+    "url": "https://shashwatvyasj.github.io/SpinBot-Control-Center/",
+    "downloadUrl": "https://github.com/shashwatvyasj/SpinBot-Control-Center/releases/download/v2.0/SpinBot-Control-Center-Setup-v2.0.exe",
+    "screenshot": [
+      "https://raw.githubusercontent.com/shashwatvyasj/SpinBot-Control-Center/main/assets/screenshots/dashboard.png",
+      "https://raw.githubusercontent.com/shashwatvyasj/SpinBot-Control-Center/main/assets/screenshots/buttons-studio.png",
+      "https://raw.githubusercontent.com/shashwatvyasj/SpinBot-Control-Center/main/assets/screenshots/dpi-scroll.png",
+      "https://raw.githubusercontent.com/shashwatvyasj/SpinBot-Control-Center/main/assets/screenshots/rgb-lighting.png"
+    ],
+    "author": {
+      "@type": "Person",
+      "name": "Shashwat Vyas",
+      "url": "https://github.com/shashwatvyasj",
+      "sameAs": [
+        "https://github.com/shashwatvyasj",
+        "https://www.instagram.com/shashwat2865/"
+      ]
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #040604;
+      --surface: #0d150f;
+      --surface-elevated: #122117;
+      --border: rgba(131, 157, 115, 0.25);
+      --sage: #839d73;
+      --moss: #547649;
+      --pine: #20592c;
+      --text: #f0f4ee;
+      --muted: #a4b39f;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 20% 0%, rgba(32, 89, 44, 0.22), transparent 45%), var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container { max-width: 1080px; margin: 0 auto; padding: 36px 20px 64px; }
+    header { text-align: center; margin-bottom: 42px; }
+    .banner {
+      width: 100%; border-radius: 16px; border: 1px solid var(--border);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75); margin-bottom: 24px;
+    }
+    .logo-row { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+    .logo-row img { width: 52px; height: 52px; border-radius: 12px; border: 1px solid var(--border); }
+    h1 { font-size: clamp(1.8rem, 3.6vw, 2.7rem); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .subtitle { max-width: 760px; margin: 0 auto 24px; color: var(--muted); font-size: 1.05rem; }
+    .cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 18px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px;
+      border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 0.95rem;
+      border: 1px solid var(--border); transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
+    .btn-primary { background: linear-gradient(135deg, var(--moss), var(--pine)); color: #f3f7f1; border-color: var(--sage); }
+    .btn-secondary { background: var(--surface); color: var(--text); }
+    .badges { font-size: 0.85rem; color: var(--sage); }
+    section { margin-top: 44px; }
+    h2 { font-size: 1.5rem; margin-bottom: 16px; border-left: 3px solid var(--sage); padding-left: 12px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+    .card {
+      background: linear-gradient(180deg, rgba(18, 30, 21, 0.95), rgba(8, 13, 9, 0.96));
+      border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    }
+    .card h3 { color: var(--sage); font-size: 1.05rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+    .shot-card img { width: 100%; border-radius: 10px; border: 1px solid var(--border); margin-bottom: 10px; }
+    .shot-card strong { display: block; margin-bottom: 4px; }
+    table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+    th, td { padding: 12px 16px; text-align: left; border-bottom: 1px solid rgba(131, 157, 115, 0.12); font-size: 0.94rem; }
+    th { color: var(--sage); background: var(--surface-elevated); }
+    footer {
+      margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border);
+      text-align: center; color: var(--muted); font-size: 0.92rem;
+    }
+    footer a { color: var(--sage); text-decoration: none; font-weight: 600; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <img class="banner" src="https://raw.githubusercontent.com/shashwatvyasj/SpinBot-Control-Center/main/assets/spinbot-banner.png" alt="SpinBot Control Center Clutch 500 Wireless Banner" />
+      <div class="logo-row">
+        <img src="https://raw.githubusercontent.com/shashwatvyasj/SpinBot-Control-Center/main/assets/spinbot-logo.png" alt="SpinBot Clutch 500 Logo" />
+        <span style="color:#839d73;font-weight:700;letter-spacing:0.06em;font-size:0.9rem;">VERSION 2.0 • DEEP AMOLED FOREST-SAGE EDITION</span>
+      </div>
+      <h1>SpinBot Clutch 500 Control Center</h1>
+      <p class="subtitle">
+        Free, lightweight open-source Windows 10/11 desktop software for the <strong>SpinBot Clutch 500 Wireless (ClutchGT500)</strong> gaming mouse. Customize multi-trigger button actions, Hold+Scroll Brightness &amp; Volume gestures, 2-button chords, Bluetooth live status, scroll speed, and 800–4800 DPI presets.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/shashwatvyasj/SpinBot-Control-Center/releases/download/v2.0/SpinBot-Control-Center-Setup-v2.0.exe">⬇️ Download Installer (.exe)</a>
+        <a class="btn btn-secondary" href="https://github.com/shashwatvyasj/SpinBot-Control-Center/releases/download/v2.0/SpinBotControlCenter.exe">⚡ Standalone App (.exe)</a>
+        <a class="btn btn-secondary" href="https://github.com/shashwatvyasj/SpinBot-Control-Center/releases/download/v2.0/SpinBot-Control-Center-v2.0-Portable.zip">📦 Portable ZIP</a>
+        <a class="btn btn-secondary" href="https://github.com/shashwatvyasj/SpinBot-Control-Center">💻 View GitHub Repo</a>
+      </div>
+      <div class="badges">MIT Licensed • Windows 10 &amp; 11 (.NET 4.8 Built-In) • Created by Shashwat Vyas</div>
+    </header>
+
+    <section>
+      <h2>Key Capabilities</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Bluetooth &amp; Live Hardware Detection</h3>
+          <p>Detects live Windows Bluetooth radio status (ON/OFF), active Bluetooth LE / 2.4GHz / Wired USB SpinBot connections, and provides a one-click <strong>Connect Mouse</strong> shortcut with live notifications.</p>
+        </div>
+        <div class="card">
+          <h3>Hold + Scroll &amp; 2-Button Chords</h3>
+          <p>Hold Back + Scroll for Volume, Forward + Scroll for Display Brightness, or press 2-Button Chords like Back + Right for Screen Snip and Back + Forward for Mute.</p>
+        </div>
+        <div class="card">
+          <h3>Multi-Trigger Button Studio</h3>
+          <p>Independent Single-Click, Double-Click, and Long-Press remapping for shortcuts, macros, productivity controls, and launching Windows apps — also works in Universal Mode with any 5-button mouse.</p>
+        </div>
+        <div class="card">
+          <h3>DPI, Scroll Speed &amp; Floating Glass HUD</h3>
+          <p>800–4800 DPI stage tracking, pointer acceleration toggle, mouse scroll wheel calibration levers, app-specific profile auto-switching, and a toggleable Floating Glass HUD pill.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Live UI Screenshots</h2>
+      <div class="grid-2">
+        <div class="card shot-card">
+          <img src="https://raw.githubusercontent.com/shashwatvyasj/SpinBot-Control-Center/main/assets/screenshots/dashboard.png" alt="SpinBot Control Center Dashboard UI" />
+          <strong>Device Dashboard</strong>
+          <p>Live Bluetooth &amp; BLE MAC readout, active profiles, and real-time click monitor.</p>
+        </div>
+        <div class="card shot-card">
+          <img src="https://raw.githubusercontent.com/shashwatvyasj/SpinBot-Control-Center/main/assets/screenshots/buttons-studio.png" alt="SpinBot Clutch 500 Button Customization Studio" />
+          <strong>Button &amp; Gesture Studio</strong>
+          <p>Interactive Clutch 500 mouse diagram with Single, Double, Long-Press, Hold+Scroll &amp; Chords.</p>
+        </div>
+        <div class="card shot-card">
+          <img src="https://raw.githubusercontent.com/shashwatvyasj/SpinBot-Control-Center/main/assets/screenshots/dpi-scroll.png" alt="SpinBot DPI and Scroll Sensitivity Settings" />
+          <strong>DPI &amp; Scroll Calibration</strong>
+          <p>6 hardware DPI preset stages, Windows pointer speed, and wheel scroll speed calibration.</p>
+        </div>
+        <div class="card shot-card">
+          <img src="https://raw.githubusercontent.com/shashwatvyasj/SpinBot-Control-Center/main/assets/screenshots/rgb-lighting.png" alt="SpinBot Clutch 500 RGB Studio" />
+          <strong>RGB Lighting Visualizer</strong>
+          <p>Spectrum wave, breathing, gradient flow, and Botanical Forest-Sage hex presets.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Supported Hardware &amp; FAQ</h2>
+      <table>
+        <thead>
+          <tr><th>Specification</th><th>SpinBot Clutch 500 Wireless (ClutchGT500)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>USB / Bluetooth IDs</td><td><code>VID 0x1235</code> • <code>PID 0xAA22</code></td></tr>
+          <tr><td>Connectivity</td><td>Bluetooth 5.0 LE, 2.4GHz Wireless Dongle, USB Type-C, Universal Mouse Fallback</td></tr>
+          <tr><td>Optical Sensor Stages</td><td>800 / 1200 / 1600 / 2400 / 3200 / 4800 DPI (6 Stages)</td></tr>
+          <tr><td>Windows Compatibility</td><td>Windows 10 &amp; Windows 11 (64-bit, zero extra installs needed)</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer>
+      Created &amp; Engineered by <strong>Shashwat Vyas</strong> •
+      <a href="https://github.com/shashwatvyasj">GitHub (@shashwatvyasj)</a> •
+      <a href="https://www.instagram.com/shashwat2865/">Instagram (@shashwat2865)</a> •
+      <a href="https://github.com/shashwatvyasj/SpinBot-Control-Center/blob/main/LICENSE">MIT License</a>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shashwatvyasj.github.io/SpinBot-Control-Center/sitemap.xml

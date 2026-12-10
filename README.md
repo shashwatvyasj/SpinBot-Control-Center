@@ -8,16 +8,16 @@
 
 # SpinBot Control Center — Clutch 500 Wireless Edition
 
-**Lightweight Dark Liquid Glass desktop companion for the SpinBot Clutch 500 Wireless (`ClutchGT500`) Gaming Mouse on Windows 10/11** — featuring multi-trigger button remapping, **Hold + Scroll** Brightness & Volume gestures, **2-Button Chords**, live **Floating Glass HUD**, scroll wheel sensitivity, PixArt optical sensor DPI & pointer tuning, RGB visualizer, and zero-lag low-level Raw Input / Hook engine.
+**Official Open-Source SpinBot Clutch 500 Software & Driver Utility (`ClutchGT500`) for Windows 10 / 11 by Shashwat Vyas** — lightweight Deep AMOLED Forest-Sage desktop companion featuring live Windows Bluetooth & mouse detection, multi-trigger button remapping, **Hold + Scroll** Brightness & Volume gestures, **2-Button Chords**, live **Floating Glass HUD**, scroll wheel sensitivity levers, optical sensor DPI tuning, and zero-lag Raw Input / Hook execution.
 
-[![Author](https://img.shields.io/badge/Author-Shashwat%20Vyas-7CFF2B?style=for-the-badge&logo=github)](https://github.com/shashwatvyasj)
-[![Instagram](https://img.shields.io/badge/Instagram-%40shashwat2865-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/shashwat2865/)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D4?style=for-the-badge&logo=windows)](releases/SpinBot-Control-Center-v2.0-Portable.zip)
-[![Framework](https://img.shields.io/badge/.NET%20Framework-4.8%20WPF-7CFF2B?style=for-the-badge)](build.ps1)
-[![Hardware](https://img.shields.io/badge/Mouse-SpinBot%20Clutch%20500%20Wireless-141920?style=for-the-badge)](FEATURE_COMPATIBILITY_REPORT.md)
-[![License](https://img.shields.io/badge/License-MIT-7CFF2B?style=for-the-badge)](LICENSE)
+[![Website](https://img.shields.io/badge/Website-GitHub%20Pages-547649?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shashwatvyasj.github.io/SpinBot-Control-Center/)
+[![Author](https://img.shields.io/badge/Author-Shashwat%20Vyas-547649?style=for-the-badge&logo=github)](https://github.com/shashwatvyasj)
+[![Instagram](https://img.shields.io/badge/Instagram-%40shashwat2865-20592C?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/shashwat2865/)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0D150F?style=for-the-badge&logo=windows)](releases/SpinBot-Control-Center-Setup-v2.0.exe)
+[![Framework](https://img.shields.io/badge/.NET%20Framework-4.8%20WPF-547649?style=for-the-badge)](build.ps1)
+[![License](https://img.shields.io/badge/License-MIT-547649?style=for-the-badge)](LICENSE)
 
-[**⬇️ Download Windows Installer (.exe)**](releases/SpinBot-Control-Center-Setup-v2.0.exe) • [**⚡ Standalone App (.exe)**](releases/SpinBotControlCenter.exe) • [**📦 Portable ZIP (v2.0)**](releases/SpinBot-Control-Center-v2.0-Portable.zip) • [**📖 Installation Guide**](INSTALLATION_GUIDE.md) • [**🔧 Troubleshooting**](TROUBLESHOOTING_GUIDE.md)
+[**🌐 Official Project Page**](https://shashwatvyasj.github.io/SpinBot-Control-Center/) • [**⬇️ Download Windows Installer (.exe)**](releases/SpinBot-Control-Center-Setup-v2.0.exe) • [**⚡ Standalone App (.exe)**](releases/SpinBotControlCenter.exe) • [**📦 Portable ZIP (v2.0)**](releases/SpinBot-Control-Center-v2.0-Portable.zip) • [**📖 Installation Guide**](INSTALLATION_GUIDE.md) • [**🔧 Troubleshooting**](TROUBLESHOOTING_GUIDE.md)
 
 </div>
 
